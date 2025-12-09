@@ -1,0 +1,33 @@
+{
+  "roles": {
+    "admin": { "label": "Admin", "dashboard": "admin/index.php", "permissions": ["read","create","update","delete"] },
+    "manajer": { "label": "Manajer", "dashboard": "manajer/index.php", "permissions": ["read","update"] },
+    "user": { "label": "User", "dashboard": "user/index.php", "permissions": ["read","create"] }
+  },
+  "modules": {
+    "dashboard": {
+      "label": "Dashboard",
+      "allowed_roles": ["admin", "manajer", "user"]
+    },
+    "produk": {
+      "label": "Produk",
+      "allowed_roles": ["admin", "manajer", "user"]
+    },
+    "kategori": {
+      "label": "Kategori",
+      "allowed_roles": ["admin"]
+    },
+    "pelanggan": {
+      "label": "Pelanggan",
+      "allowed_roles": ["admin", "user"]
+    },
+    "pesanan": {
+      "label": "Pesanan",
+      "allowed_roles": ["admin", "manajer", "user"]
+    },
+    "laporan": {
+      "label": "Laporan Penjualan",
+      "allowed_roles": ["admin", "manajer"]
+    }
+  }
+}
